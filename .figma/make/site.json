@@ -1,0 +1,10 @@
+{
+  "description": "追蹤每月收入與支出、分析消費類別並計算存錢目標，協助日常使用者掌握預算與規劃財務。",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
